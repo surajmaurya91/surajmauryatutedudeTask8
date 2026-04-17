@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.container {
+    min-height: 100vh;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 20px 2.5%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.hamburgerMenu{
+    display: none;
+    
+}
+   
+
+.user-btn {
+    background-color: #e8f4fd;
+    padding: 10px 20px;
+    border-radius: 12px;
+    color: #3498db;
+    font-weight: 600;
+}
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+    gap: 40px;
+}
+
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #444;
+    line-height: 1.2;
+}
+
+.hero-content .blue-text {
+    font-size: 42px;
+    color: #3498db;
+}
+
+.hero-content p {
+    margin-top: 20px;
+    color: #888;
+    line-height: 1.6;
+    max-width: 450px;
+}
+button {
+    padding: 12px 30px;
+    color: white;
+    border: none;
+    background-color: #1DA1F2;
+    border-radius: 15px; 
+    margin-top: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px; 
+    height: auto;
+}
+/* for tablet */
+@media (max-width:900px) {
+    body{
+        background-color: aqua;
+    }
+   
+    .hero-content h1, .hero-content .blue-text {
+        font-size: 32px;
+    }
+    .hero-image img {
+        max-width: 400px;
+    }
+}
+/* for smartphone */
+@media (max-width: 720px) {
+    body {
+        background-color: yellow;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+
+    .hamburgerMenu {                                                                                                    
+        display: block; 
+        position: relative;
+    }
+
+    .hamburger-btn {
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+    }
+
+    .mobile-dropdown {
+        display: none;
+        position: absolute;
+        top: 40px; 
+        right: 0;
+        background-color: white; 
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2); 
+        border-radius: 10px;
+        width: 150px;
+        z-index: 999;
+        flex-direction: column;
+        overflow: hidden;
+    }
+    .hamburger-btn:focus + .mobile-dropdown,
+    .mobile-dropdown:hover {
+        display: flex; 
+    }
+    .mobile-dropdown a {
+        padding: 15px;
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+        border-bottom: 1px solid #f1f1f1;
+        transition: 0.3s;
+    }
+
+    .mobile-dropdown a:hover {
+        background-color: #f9f9f9;
+        color: #3498db;
+    }
+    .hero-section {
+        flex-direction: column;
+        text-align: left;
+        padding-top: 20px;
+    }
+    
+    .hero-content h1, .hero-content .blue-text {
+        font-size: 28px;
+    }
+    
+    .hero-content {
+        order: 1;
+    }
+
+    .hero-image {
+        order: 2;
+        width: 100%;
+    }
+    
+    .hero-image img {
+        max-width: 300px;
+    }
+
+    button {
+        width: 100%; 
+        border-radius: 15px;
+    }
+}
